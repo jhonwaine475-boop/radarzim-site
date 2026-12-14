@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jhonwaine475-boop.github.io/radarzim-site/sitemap.xml
